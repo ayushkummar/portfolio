@@ -29,7 +29,7 @@ const About = () => {
           {/* Skills */}
           <div className="about-skills">
             <div className="about-skill">
-              <p>HTML & CSS</p>
+              <p>AI & Machine Learning</p>
               <hr style={{ width: "80%" }} />
             </div>
             <div className="about-skill">
